@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor Fathima | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Home Section -->
+    <div id="header">
+        <div class="container">
+            <nav>
+                <h1 class="logo">Noor Fathima</h1>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <i class="fa-solid fa-circle-xmark"></i>
+                </ul>
+                <i class="fa-solid fa-bars"></i>
+            </nav>
+
+            <div class="row">
+                <div class="about-col-1">
+                    <p>DevOps Engineer</p>
+                    <h1>Hi, I'm <span>Noor</span> Fathima<br>From Kerala</h1>
+                </div>
+                <div class="about-col-2">
+                    <img src="images/noor.jpg" alt="Noor Fathima">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container about-container">
+            <div class="about-row">
+                <div class="about-col-1">
+                    <img src="images/noor2.jpg" alt="Noor Fathima">
+                </div>
+
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        I am Noor Fathima, pursuing a Master of Computer Applications with a focus on modern software technologies and cloud computing.
+                        I’m passionate about leveraging technology to create scalable, secure, and impactful digital solutions.
+                        Throughout my academic journey, I’ve gained hands-on experience in programming (Java, Python, C++),
+                        web technologies (HTML, CSS, JavaScript, React), and cloud services (AWS, Azure).
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills', event)">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience', event)">Experience</p>
+                        <p class="tab-links" onclick="opentab('education', event)">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Cloud Computing</span><br>AWS, Microsoft Azure, VM, IAM, GCP</li>
+                            <li><span>Backend Development</span><br>Python, Node.js, Flask</li>
+                            <li><span>Database Management</span><br>SQL, MongoDB</li>
+                            <li><span>Version Control</span><br>Git & GitHub</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Cloud Computing Intern — Soften Technologies</span><br>Hands-on training in AWS, Azure, and Cloud Infrastructure Management (6 Months)</li>
+                            <li><span>Bank IT Support — Dignity Enterprises</span><br>Assisted in troubleshooting software and system maintenance (5 Months)</li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>MCA - Master of Computer Applications</span><br>Calicut University</li>
+                            <li><span>BCA — Bachelor of Computer Applications</span><br>MG University</li>
+                            <li><span>Cloud Computing Course</span><br>Soften Technologies</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                    <h2>Cloud Computing</h2>
+                    <p>I deploy and manage applications on AWS and Azure, focusing on cloud storage, virtual machines, and serverless solutions to build scalable, secure, and efficient systems.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-brands fa-python"></i>
+                    <h2>Python Development</h2>
+                    <p>I build dynamic web and backend applications using Python, Flask, and Django. I focus on creating data-based, efficient, and secure software solutions.</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-database"></i>
+                    <h2>Database Management</h2>
+                    <p>I design and manage relational and non-relational databases using MySQL and MongoDB. I focus on data modeling, optimization, and integration to ensure high performance and reliability.</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Portfolio Section -->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="images/work-1.jpg" alt="Logo Design">
+                    <div class="layer">
+                        <h3>Logo Design</h3>
+                        <p>A creative logo design app for crafting modern and minimal brand identities.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-2.jpg" alt="Cosmetics Store">
+                    <div class="layer">
+                        <h3>Cosmetics Store</h3>
+                        <p>An elegant cosmetics store website showcasing beauty products with a modern layout.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work-3.jpg" alt="Online Shopping">
+                    <div class="layer">
+                        <h3>Online Shopping</h3>
+                        <p>A responsive e-commerce app that allows users to explore, add to cart, and purchase products effortlessly.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!---------contact--------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact-left">
+                    <h1 class="sub-title">Contact Me</h1>
+                    <p><i class="fa-solid fa-paper-plane"></i>noorfathima7890123@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>9496795822</p>
+                    <div class="social-icons">
+                        <a href=""></a><i class="fa-brands fa-linkedin"></i></a>
+                        <a href=""></a><i class="fa-brands fa-instagram"></i></a>
+                        <a href=""></a><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                    <a href="" class="btn btn2">Download CV</a>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email"required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea> 
+                        <button type="submit" class="btn btn2">Submit</button>     
+                        </form>
+                </div>
+
+            </div>
+        </div>
+
+        </div>
+    </div>
+
+    <!-- Font Awesome Script -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+    <!-- Tab Script -->
+    <script>""
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname, event) {
+            for (let tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (let tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+</body>
+</html>
